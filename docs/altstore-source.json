@@ -1,0 +1,31 @@
+{
+  "name": "Anko Works",
+  "identifier": "jp.anko.snapbrowser.source",
+  "apps": [
+    {
+      "name": "SnapBrowser",
+      "bundleIdentifier": "jp.anko.snapbrowser",
+      "developerName": "Anko Works",
+      "subtitle": "ページをそのまま保存するブラウザ",
+      "localizedDescription": "スナップショット保存が主役のブラウザ。ページを画像・HTML・テキスト・PDFの自己完結セットで保存し、オフラインでもそのまま開けます。",
+      "iconURL": "https://anko-works.github.io/snapbrowser/snapbrowser-icon.png",
+      "tintColor": "2F4BFF",
+      "versions": [
+        {
+          "version": "0.4.58",
+          "buildVersion": "63",
+          "date": "2026-12-16T08:46:00+09:00",
+          "localizedDescription": "Shieldsに広告ドメインを追加。",
+          "downloadURL": "https://anko-works.github.io/snapbrowser/SnapBrowser.ipa",
+          "size": 2008399,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
