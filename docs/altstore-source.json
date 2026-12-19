@@ -12,12 +12,12 @@
       "tintColor": "2F4BFF",
       "versions": [
         {
-          "version": "0.4.67",
-          "buildVersion": "72",
-          "date": "2026-12-19T14:51:47Z",
-          "localizedDescription": "履歴・ブックマーク等のタップで確実に開くよう修正",
+          "version": "0.4.68",
+          "buildVersion": "73",
+          "date": "2026-12-19",
+          "localizedDescription": "Playlist video picture-in-picture (PiP).",
           "downloadURL": "https://anko-works.github.io/snapbrowser/SnapBrowser.ipa",
-          "size": 2201124,
+          "size": 2215262,
           "minOSVersion": "17.0"
         }
       ],
