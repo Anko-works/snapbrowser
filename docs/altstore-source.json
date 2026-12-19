@@ -12,12 +12,12 @@
       "tintColor": "2F4BFF",
       "versions": [
         {
-          "version": "0.4.64",
-          "buildVersion": "69",
-          "date": "2026-12-19T09:13:02Z",
-          "localizedDescription": "広告リダイレクト遮断: 別サイトからポップ／リダイレクト系ドメインへの遷移を止めるようになりました。",
+          "version": "0.4.65",
+          "buildVersion": "70",
+          "date": "2026-12-19T14:35:03Z",
+          "localizedDescription": "Freeze fixes: scroll bar, background-tab media scan, async library scan, debounced saves, freeze log in Settings.",
           "downloadURL": "https://anko-works.github.io/snapbrowser/SnapBrowser.ipa",
-          "size": 2147034,
+          "size": 2167588,
           "minOSVersion": "17.0"
         }
       ],
