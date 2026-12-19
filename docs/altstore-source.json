@@ -12,12 +12,12 @@
       "tintColor": "2F4BFF",
       "versions": [
         {
-          "version": "0.4.70",
-          "buildVersion": "75",
-          "date": "2026-12-20",
-          "localizedDescription": "Playlist復帰バグ修正、リピート再生（オフ/全曲/1曲）、Playlistグループ、プレイヤーミュート",
+          "version": "0.4.71",
+          "buildVersion": "76",
+          "date": "2026-12-20T01:52:01+09:00",
+          "localizedDescription": "Playlistとタブ動画が互いに止め合わないように修正（音声ミックス再生・自動再開）",
           "downloadURL": "https://anko-works.github.io/snapbrowser/SnapBrowser.ipa",
-          "size": 2335214,
+          "size": 2335209,
           "minOSVersion": "17.0"
         }
       ],
