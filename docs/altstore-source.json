@@ -12,12 +12,12 @@
       "tintColor": "2F4BFF",
       "versions": [
         {
-          "version": "0.4.65",
-          "buildVersion": "70",
-          "date": "2026-12-19T14:35:03Z",
-          "localizedDescription": "Freeze fixes: scroll bar, background-tab media scan, async library scan, debounced saves, freeze log in Settings.",
+          "version": "0.4.66",
+          "buildVersion": "71",
+          "date": "2026-12-19T14:44:00Z",
+          "localizedDescription": "Tab mute fix + bookmark/history list performance",
           "downloadURL": "https://anko-works.github.io/snapbrowser/SnapBrowser.ipa",
-          "size": 2167588,
+          "size": 2196425,
           "minOSVersion": "17.0"
         }
       ],
