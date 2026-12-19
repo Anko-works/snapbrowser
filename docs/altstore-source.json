@@ -12,12 +12,12 @@
       "tintColor": "2F4BFF",
       "versions": [
         {
-          "version": "0.4.69",
-          "buildVersion": "74",
+          "version": "0.4.70",
+          "buildVersion": "75",
           "date": "2026-12-20",
-          "localizedDescription": "Playlistを閉じても再生継続＋ミニプレイヤー＋PiPでタブへ戻る",
+          "localizedDescription": "Playlist復帰バグ修正、リピート再生（オフ/全曲/1曲）、Playlistグループ、プレイヤーミュート",
           "downloadURL": "https://anko-works.github.io/snapbrowser/SnapBrowser.ipa",
-          "size": 2263034,
+          "size": 2335214,
           "minOSVersion": "17.0"
         }
       ],
