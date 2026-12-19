@@ -12,12 +12,12 @@
       "tintColor": "2F4BFF",
       "versions": [
         {
-          "version": "0.4.59",
-          "buildVersion": "64",
-          "date": "2026-12-19T10:48:16+09:00",
-          "localizedDescription": "t.meなどのリンクで外部アプリに飛ぶか確認するアラートを追加。",
+          "version": "0.4.60",
+          "buildVersion": "65",
+          "date": "2026-12-19T16:23:29+09:00",
+          "localizedDescription": "web.telegram.orgのリンクでも外部アプリに飛ぶか確認するアラートを出すよう修正。",
           "downloadURL": "https://anko-works.github.io/snapbrowser/SnapBrowser.ipa",
-          "size": 2032457,
+          "size": 2034764,
           "minOSVersion": "17.0"
         }
       ],
