@@ -12,12 +12,12 @@
       "tintColor": "2F4BFF",
       "versions": [
         {
-          "version": "0.4.61",
-          "buildVersion": "66",
-          "date": "2026-12-19T17:17:49+09:00",
-          "localizedDescription": "ユーザースクリプト（Tampermonkey形式）機能を追加。設定から貼り付け・URL取り込み・有効/無効・編集ができます。",
+          "version": "0.4.62",
+          "buildVersion": "67",
+          "date": "2026-12-19T17:32:25+09:00",
+          "localizedDescription": "Greasy Fork対応ユーザースクリプト（@require/@resource/GM_info/手動更新）",
           "downloadURL": "https://anko-works.github.io/snapbrowser/SnapBrowser.ipa",
-          "size": 2099325,
+          "size": 2135548,
           "minOSVersion": "17.0"
         }
       ],
