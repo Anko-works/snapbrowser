@@ -14,10 +14,10 @@
         {
           "version": "0.4.63",
           "buildVersion": "68",
-          "date": "2026-12-19T17:44:55+09:00",
-          "localizedDescription": "複数ウィンドウ間で履歴・ブックマーク等を同期（共有ストア化）",
+          "date": "2026-12-19T17:48:14+09:00",
+          "localizedDescription": "複数ウィンドウ同期＋意図しない戻る防止＋メニュー並び替え",
           "downloadURL": "https://anko-works.github.io/snapbrowser/SnapBrowser.ipa",
-          "size": 2145004,
+          "size": 2146021,
           "minOSVersion": "17.0"
         }
       ],
