@@ -12,12 +12,12 @@
       "tintColor": "2F4BFF",
       "versions": [
         {
-          "version": "0.4.62",
-          "buildVersion": "67",
-          "date": "2026-12-19T17:32:25+09:00",
-          "localizedDescription": "Greasy Fork対応ユーザースクリプト（@require/@resource/GM_info/手動更新）",
+          "version": "0.4.63",
+          "buildVersion": "68",
+          "date": "2026-12-19T17:44:55+09:00",
+          "localizedDescription": "複数ウィンドウ間で履歴・ブックマーク等を同期（共有ストア化）",
           "downloadURL": "https://anko-works.github.io/snapbrowser/SnapBrowser.ipa",
-          "size": 2135548,
+          "size": 2145004,
           "minOSVersion": "17.0"
         }
       ],
