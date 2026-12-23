@@ -12,12 +12,12 @@
       "tintColor": "2F4BFF",
       "versions": [
         {
-          "version": "0.4.71",
-          "buildVersion": "76",
-          "date": "2026-12-20T01:52:01+09:00",
-          "localizedDescription": "Playlistとタブ動画が互いに止め合わないように修正（音声ミックス再生・自動再開）",
+          "version": "0.4.72",
+          "buildVersion": "77",
+          "date": "2026-12-23T18:06:53+09:00",
+          "localizedDescription": "x.com/twitter.comの動画を本体組み込みでループ再生。アドレスバーにjavascript:を入れるとブックマークレットとして実行",
           "downloadURL": "https://anko-works.github.io/snapbrowser/SnapBrowser.ipa",
-          "size": 2335209,
+          "size": 2336869,
           "minOSVersion": "17.0"
         }
       ],
